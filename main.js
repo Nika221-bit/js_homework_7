@@ -61,4 +61,51 @@ function iseven(numb4) {
 console.log(iseven(prompt("შეიყვანეთ რიცხვი")))
 
 //დავალება 3.8
+//ამ ამოცანის შესრულება ცოტა გამიჭირდა და ვიდეოები მოვიხმარე
+function getSubstring(str2,length){
+    if(length < 0){
+        return "";
+    }if(length > str2.length){
+        return str2
+    }
+     return str2.substring(0, length);
 
+}
+console.log(getSubstring("HelloWorld", 5));
+console.log(getSubstring("გამარჯობა", 4)); 
+
+//დავალება 3.9
+//შემდეგ მივუბრუნდები
+// function  address(addr){
+//     const element = document.getElementById("my-Address")
+//     let html = promt(element.innerHTML())
+
+// }
+// address();
+
+//დავალება 3.10
+
+function double(num1, num2) {
+  let sum = num1 * num2;
+  return [
+    Math.round(sum / 10) * 10,   
+    Math.round(sum / 100) * 100, 
+    Math.round(sum)]           
+}
+
+console.log(double(4, 5))
+
+//დავალება 3.11
+
+function html(){
+    let text = "მე მიყვარს html"
+    return text.replaceAll("html","")
+}
+console.log(html())
+
+//დავალება 3.11
+
+function square(num){
+    return num * num
+}
+console.log(square(5))
