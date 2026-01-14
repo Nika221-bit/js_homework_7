@@ -61,7 +61,7 @@ function iseven(numb4) {
 console.log(iseven(prompt("შეიყვანეთ რიცხვი")))
 
 //დავალება 3.8
-//ამ ამოცანის შესრულება ცოტა გამიჭირდა და ვიდეოები მოვიხმარე
+
 function getSubstring(str2,length){
     if(length < 0){
         return "";
@@ -75,13 +75,16 @@ console.log(getSubstring("HelloWorld", 5));
 console.log(getSubstring("გამარჯობა", 4)); 
 
 //დავალება 3.9
-//შემდეგ მივუბრუნდები
-// function  address(addr){
-//     const element = document.getElementById("my-Address")
-//     let html = promt(element.innerHTML())
 
-// }
-// address();
+//ამ ამოცანის შესრულება ცოტა გამიჭირდა და ვიდეოები მოვიხმარე
+function address(addr) {
+  document.getElementById("my-Address").innerHTML += addr + "<br>";
+}
+
+let useraddress = prompt("შეიყვანეთ ტექსტი : ");
+
+address(useraddress);
+
 
 //დავალება 3.10
 
